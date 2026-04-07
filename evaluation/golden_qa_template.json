@@ -1,0 +1,27 @@
+[
+  {
+    "question": "REPLACE WITH: An easy question whose answer appears in a single paragraph",
+    "ground_truth": "REPLACE WITH: The expected answer",
+    "difficulty": "easy"
+  },
+  {
+    "question": "REPLACE WITH: Another easy question from your documents",
+    "ground_truth": "REPLACE WITH: The expected answer",
+    "difficulty": "easy"
+  },
+  {
+    "question": "REPLACE WITH: A medium question requiring info from multiple sections",
+    "ground_truth": "REPLACE WITH: The expected combined answer",
+    "difficulty": "medium"
+  },
+  {
+    "question": "REPLACE WITH: A hard question requiring inference",
+    "ground_truth": "REPLACE WITH: The inferred answer",
+    "difficulty": "hard"
+  },
+  {
+    "question": "REPLACE WITH: A question that is NOT in any of your documents",
+    "ground_truth": "REFUSAL_EXPECTED",
+    "difficulty": "out_of_scope"
+  }
+]
