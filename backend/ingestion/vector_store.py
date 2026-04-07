@@ -58,7 +58,7 @@ class VectorStore:
 
         # Get or create the collection
         # Collection = equivalent of a Pinecone index
-        self.connetion = self.get_or_create_collection(
+        self.collection = self.client.get_or_create_collection(
             name=COLLECTION_NAME,
             metadata={"hnsw:space": "cosine"}  # Use cosine similarity
         )
